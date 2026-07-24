@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eeman Azim — Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Eeman Azim, Computer Science student and frontend developer."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============ CUSTOM CURSOR / SCROLL PROGRESS ============ -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">EA<span class="logo-dot">.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#home" class="nav-link active" data-section="home">Home</a>
+          </li>
+          <li>
+            <a href="#about" class="nav-link" data-section="about">About</a>
+          </li>
+          <li>
+            <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+          </li>
+          <li>
+            <a href="#projects" class="nav-link" data-section="projects"
+              >Projects</a
+            >
+          </li>
+          <li>
+            <a href="#education" class="nav-link" data-section="education"
+              >Education</a
+            >
+          </li>
+          <li>
+            <a href="#leadership" class="nav-link" data-section="leadership"
+              >Leadership</a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="nav-link" data-section="contact"
+              >Contact</a
+            >
+          </li>
+        </ul>
+
+        <a href="assets/resume.pdf" class="btn btn-nav" download>Resume</a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ============ HERO ============ -->
+    <header class="hero" id="home">
+      <div class="hero-bg">
+        <div class="hero-grid"></div>
+        <div class="hero-glow"></div>
+      </div>
+
+      <div class="hero-container">
+        <div class="hero-text">
+          <p class="hero-eyebrow">
+            <span class="status-dot"></span>Available for internship &amp;
+            junior roles
+          </p>
+
+          <h1 class="hero-title">Eeman Azim</h1>
+
+          <p class="hero-role">
+            <span class="role-static">Building interfaces with</span>
+            <span class="role-rotator" id="roleRotator">React.js</span>
+          </p>
+
+          <p class="hero-desc">
+            Computer Science student at HITEC University, Taxila; turning
+            coursework in data structures and web development into real, working
+            products. I care about clean code, thoughtful interfaces, and
+            shipping things that actually get used.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path
+                  d="M3 8h10M9 4l4 4-4 4"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a href="assets/resume.pdf" class="btn btn-outline" download
+              >Download Resume</a
+            >
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <div class="hero-meta">
+            <span>📍 Islamabad, Pakistan</span>
+            <span class="meta-sep">•</span>
+            <a
+              href="https://github.com/eemanazim"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >
+            <span class="meta-sep">•</span>
+            <a
+              href="https://www.linkedin.com/in/eemanazim"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="id-card">
+            <div class="id-card-row">
+              <span class="id-label">Name</span>
+              <span class="id-value">Eeman Azim</span>
+            </div>
+            <div class="id-card-row">
+              <span class="id-label">Role</span>
+              <span class="id-value">Frontend Developer</span>
+            </div>
+            <div class="id-card-row">
+              <span class="id-label">Based in</span>
+              <span class="id-value">Islamabad, Pakistan</span>
+            </div>
+            <div class="id-card-row">
+              <span class="id-label">Graduating</span>
+              <span class="id-value">2027</span>
+            </div>
+            <div class="id-card-divider"></div>
+            <div class="id-card-stack">
+              <div class="id-stack-item">
+                <span class="id-stack-num">05</span>
+                <span>Projects shipped &amp; in progress</span>
+              </div>
+              <div class="id-stack-item">
+                <span class="id-stack-num">02</span>
+                <span>Leadership roles at Robotec</span>
+              </div>
+            </div>
+            <div class="id-card-tag">BSCS &apos;27</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll down">
+        <span>Scroll</span>
+        <div class="scroll-line"><div class="scroll-line-fill"></div></div>
+      </a>
+    </header>
+
+    <main>
+      <!-- ============ ABOUT ============ -->
+      <section class="section" id="about">
+        <div class="container">
+          <p class="section-eyebrow">01 · About</p>
+          <h2 class="section-title">
+            A student who'd rather build than memorize.
+          </h2>
+
+          <div class="about-grid">
+            <div class="about-copy">
+              <p>
+                I'm a Computer Science student passionate about software
+                development and problem-solving, currently in my third year at
+                HITEC University, Taxila. My coursework covers data structures,
+                algorithms, OOP, database systems, and web design, but most of
+                what I know, I picked up by building things outside the
+                classroom.
+              </p>
+              <p>
+                That's meant full-stack apps connecting PHP backends to MySQL
+                databases, a React-based task manager, a cryptography
+                benchmarking tool in Python, and right now, a full student
+                portal with authentication and role-based dashboards. Alongside
+                the code, I lead the content writing team for Robotec, HITEC's
+                flagship robotics event.
+              </p>
+              <p>
+                I'm looking for an internship or junior role where I can keep
+                learning fast, ship real features, and work with people who care
+                about the details as much as I do.
+              </p>
+            </div>
+
+            <div class="about-stats">
+              <div class="stat-card">
+                <span class="stat-number">2027</span>
+                <span class="stat-label">Expected Graduation</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">5</span>
+                <span class="stat-label">Projects Built &amp; Building</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">2×</span>
+                <span class="stat-label">Robotec Leadership Roles</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">3+</span>
+                <span class="stat-label">Languages: Python, JS, Java</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SKILLS ============ -->
+      <section class="section section-alt" id="skills">
+        <div class="container">
+          <p class="section-eyebrow">02 · Skills</p>
+          <h2 class="section-title">Tools I reach for.</h2>
+
+          <div class="skills-grid">
+            <div class="skill-card">
+              <div class="skill-icon">{'}'}</div>
+              <h3>Languages</h3>
+              <ul class="skill-tags">
+                <li>Python</li>
+                <li>Java</li>
+                <li>JavaScript</li>
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-icon">◧</div>
+              <h3>Frontend</h3>
+              <ul class="skill-tags">
+                <li>React.js</li>
+                <li>Responsive Design</li>
+                <li>UI/UX Basics</li>
+              </ul>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-icon">⌁</div>
+              <h3>Backend</h3>
+              <ul class="skill-tags">
+                <li>Node.js</li>
+                <li>REST APIs</li>
+                <li>PHP</li>
+              </ul>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-icon">▤</div>
+              <h3>Database</h3>
+              <ul class="skill-tags">
+                <li>MySQL</li>
+                <li>MongoDB</li>
+              </ul>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-icon">✦</div>
+              <h3>Tools</h3>
+              <ul class="skill-tags">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+                <li>Figma</li>
+              </ul>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-icon">◎</div>
+              <h3>Soft Skills</h3>
+              <ul class="skill-tags">
+                <li>Team Collaboration</li>
+                <li>Problem Solving</li>
+                <li>Communication</li>
+                <li>Adaptability</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section class="section" id="projects">
+        <div class="container">
+          <p class="section-eyebrow">03 · Projects</p>
+          <h2 class="section-title">Things I've built.</h2>
+
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card">
+              <div class="project-thumb" data-label="Task Manager">
+                <svg viewBox="0 0 200 140" class="thumb-svg">
+                  <rect x="20" y="20" width="160" height="18" rx="4" />
+                  <rect
+                    x="20"
+                    y="48"
+                    width="110"
+                    height="12"
+                    rx="3"
+                    opacity="0.6"
+                  />
+                  <rect
+                    x="20"
+                    y="68"
+                    width="140"
+                    height="12"
+                    rx="3"
+                    opacity="0.4"
+                  />
+                  <rect
+                    x="20"
+                    y="98"
+                    width="60"
+                    height="24"
+                    rx="6"
+                    opacity="0.8"
+                  />
+                  <rect
+                    x="90"
+                    y="98"
+                    width="60"
+                    height="24"
+                    rx="6"
+                    opacity="0.5"
+                  />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>Student Task Manager</h3>
+                <p>
+                  React-based task manager for students, with priority tagging,
+                  deadline tracking, and completion status built on reusable
+                  components and hooks.
+                </p>
+                <div class="project-tags">
+                  <span>React.js</span><span>JavaScript</span><span>Hooks</span>
+                </div>
+                <div class="project-links">
+                  <span class="project-link project-link--disabled"
+                    >Repo not public yet</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card">
+              <div class="project-thumb" data-label="Emergency Network">
+                <svg viewBox="0 0 200 140" class="thumb-svg">
+                  <circle cx="60" cy="70" r="10" />
+                  <circle cx="140" cy="40" r="10" opacity="0.7" />
+                  <circle cx="150" cy="100" r="10" opacity="0.5" />
+                  <circle cx="100" cy="100" r="10" opacity="0.8" />
+                  <line x1="60" y1="70" x2="140" y2="40" stroke-width="2" />
+                  <line x1="60" y1="70" x2="150" y2="100" stroke-width="2" />
+                  <line x1="60" y1="70" x2="100" y2="100" stroke-width="2" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>Emergency Network Web App</h3>
+                <p>
+                  Full-stack emergency communication platform — PHP backend and
+                  MySQL database storing alert and contact data, with a fast,
+                  clear frontend for time-sensitive use.
+                </p>
+                <div class="project-tags">
+                  <span>HTML/CSS/JS</span><span>PHP</span><span>MySQL</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/eemanazim/emergency_network_helping-web"
+                    target="_blank"
+                    rel="noopener"
+                    class="project-link"
+                  >
+                    View on GitHub
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                      <path
+                        d="M3 8h10M9 4l4 4-4 4"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card">
+              <div class="project-thumb" data-label="CryptoBench">
+                <svg viewBox="0 0 200 140" class="thumb-svg">
+                  <rect x="30" y="30" width="20" height="80" opacity="0.9" />
+                  <rect x="60" y="55" width="20" height="55" opacity="0.7" />
+                  <rect x="90" y="40" width="20" height="70" opacity="0.5" />
+                  <rect x="120" y="65" width="20" height="45" opacity="0.6" />
+                  <rect x="150" y="25" width="20" height="85" opacity="0.9" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>CryptoBench</h3>
+                <p>
+                  Benchmarking tool for classical ciphers such as Caesar,
+                  Vigenère, substitution with frequency-analysis based
+                  cryptanalysis to test cipher strength.
+                </p>
+                <div class="project-tags">
+                  <span>Python</span><span>Cryptography</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/eemanazim/cryptobench"
+                    target="_blank"
+                    rel="noopener"
+                    class="project-link"
+                  >
+                    View on GitHub
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                      <path
+                        d="M3 8h10M9 4l4 4-4 4"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card">
+              <div class="project-thumb" data-label="Library System">
+                <svg viewBox="0 0 200 140" class="thumb-svg">
+                  <rect x="30" y="25" width="14" height="90" />
+                  <rect x="52" y="25" width="14" height="90" opacity="0.7" />
+                  <rect x="74" y="25" width="14" height="90" opacity="0.5" />
+                  <rect x="96" y="25" width="14" height="90" opacity="0.8" />
+                  <rect x="118" y="25" width="14" height="90" opacity="0.6" />
+                  <rect x="140" y="25" width="14" height="90" opacity="0.9" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>Library Management System</h3>
+                <p>
+                  Relational MySQL system with a normalized schema and ER
+                  diagram, plus PHP-driven logic for issuing, returning, and
+                  searching book records.
+                </p>
+                <div class="project-tags">
+                  <span>PHP</span><span>MySQL</span>
+                </div>
+                <div class="project-links">
+                  <span class="project-link project-link--disabled"
+                    >Repo not public yet</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5 - currently building -->
+            <article class="project-card project-card--wip">
+              <div class="project-thumb" data-label="Student Portal">
+                <svg viewBox="0 0 200 140" class="thumb-svg">
+                  <rect
+                    x="20"
+                    y="20"
+                    width="70"
+                    height="45"
+                    rx="6"
+                    opacity="0.7"
+                  />
+                  <rect
+                    x="100"
+                    y="20"
+                    width="80"
+                    height="45"
+                    rx="6"
+                    opacity="0.5"
+                  />
+                  <rect
+                    x="20"
+                    y="75"
+                    width="80"
+                    height="45"
+                    rx="6"
+                    opacity="0.5"
+                  />
+                  <rect
+                    x="110"
+                    y="75"
+                    width="70"
+                    height="45"
+                    rx="6"
+                    opacity="0.8"
+                  />
+                </svg>
+              </div>
+              <div class="project-body">
+                <span class="wip-badge">In Progress</span>
+                <h3>Full-Stack Student Portal</h3>
+                <p>
+                  Building a full-stack portal with user authentication, CRUD
+                  operations, and role-based dashboards — expected completion
+                  mid-2026.
+                </p>
+                <div class="project-tags">
+                  <span>React.js</span><span>Node.js</span><span>Express</span
+                  ><span>MongoDB</span>
+                </div>
+                <div class="project-links">
+                  <span class="project-link project-link--disabled"
+                    >Coming Soon</span
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EDUCATION ============ -->
+      <section class="section section-alt" id="education">
+        <div class="container">
+          <p class="section-eyebrow">04 · Education</p>
+          <h2 class="section-title">Where it's coming from.</h2>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2023 — 2027 (Expected)</span>
+                <h3>BS in Computer Science</h3>
+                <p class="timeline-org">HITEC University, Taxila</p>
+                <p>
+                  Coursework: Data Structures, Algorithms, Object-Oriented
+                  Programming, Database Systems, Web Design &amp; Development.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ LEADERSHIP ============ -->
+      <section class="section" id="leadership">
+        <div class="container">
+          <p class="section-eyebrow">05 · Leadership</p>
+          <h2 class="section-title">Beyond the codebase.</h2>
+
+          <div class="leadership-grid">
+            <div class="leadership-card">
+              <span class="leadership-year">2026</span>
+              <h3>Director — Content Writing</h3>
+              <p class="leadership-org">Robotec 8.0, HITEC University</p>
+              <p>
+                Leading the content writing team for HITEC's flagship robotics
+                event — overseeing messaging, event copy, and written
+                communications.
+              </p>
+            </div>
+            <div class="leadership-card">
+              <span class="leadership-year">2025</span>
+              <h3>Assistant Head — Content Writing</h3>
+              <p class="leadership-org">Robotec 7.0, HITEC University</p>
+              <p>
+                Supported the content writing team, contributing to event copy
+                and written materials for the event.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section section-alt" id="contact">
+        <div class="container">
+          <p class="section-eyebrow">06 · Contact</p>
+          <h2 class="section-title">Let's work together.</h2>
+
+          <div class="contact-grid">
+            <div class="contact-info">
+              <p class="contact-lead">
+                Open to internships, junior frontend roles, and interesting
+                collaborations. The fastest way to reach me is email, I'll
+                usually reply within a day.
+              </p>
+
+              <a href="mailto:eemanazim49@gmail.com" class="contact-item">
+                <span class="contact-icon">✉</span>
+                <span>eemanazim49@gmail.com</span>
+              </a>
+              <a
+                href="https://github.com/eemanazim"
+                target="_blank"
+                rel="noopener"
+                class="contact-item"
+              >
+                <span class="contact-icon">⌥</span>
+                <span>github.com/eemanazim</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/eemanazim"
+                target="_blank"
+                rel="noopener"
+                class="contact-item"
+              >
+                <span class="contact-icon">in</span>
+                <span>linkedin.com/in/eemanazim</span>
+              </a>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+              <div class="form-row">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="form-row">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell me a bit about the opportunity or project..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                Send Message
+              </button>
+              <p class="form-note" id="formNote"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <p>
+          &copy; <span id="year"></span> Eeman Azim. Built with HTML, CSS &amp;
+          JavaScript.
+        </p>
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+          ↑
+        </button>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
